@@ -1,0 +1,14 @@
+{
+  "$schema": "https://unpkg.com/api@8/schema.json",
+  "apis": [
+    {
+      "private": true,
+      "identifier": "render-api",
+      "source": "@render-api/v1.0#4busbfbmx5a2hpx",
+      "integrity": "sha512-+AgSAuChV28aEkUwpEraplg9OT+YUGBmXsTitG7x4hF+HIkAKGnTyYC602tplYHJDTgf+Tf/SrB+H8NwP9m8ig==",
+      "installerVersion": "8.0.1",
+      "language": "js",
+      "createdAt": "2026-12-02T01:52:52.012Z"
+    }
+  ]
+}
